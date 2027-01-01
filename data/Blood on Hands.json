@@ -8,5 +8,10 @@
     "percentToQualify": "100",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "HappyGuy",
+            "link": "https://youtu.be/fK8t8Yq4mv8",
+            "percent": 100
+        }
     ]
 }
